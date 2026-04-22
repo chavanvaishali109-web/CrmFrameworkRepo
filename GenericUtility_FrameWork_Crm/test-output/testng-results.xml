@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-20T16:19:48 IST" name="Default suite" finished-at="2026-04-20T16:19:48 IST" duration-ms="49">
+    <groups>
+      <group name="smokeTest">
+        <method signature="CreateContactTestScript.createcontactTest()[pri:0, instance:crmGenericUtility.contacttest.CreateContactTestScript@3857f613]" name="createcontactTest" class="crmGenericUtility.contacttest.CreateContactTestScript"/>
+      </group> <!-- smokeTest -->
+    </groups>
+    <test started-at="2026-04-20T16:19:48 IST" name="Default test" finished-at="2026-04-20T16:19:48 IST" duration-ms="49">
+      <class name="crmGenericUtility.contacttest.CreateContactTestScript">
+        <test-method is-config="true" signature="configBS()[pri:0, instance:crmGenericUtility.contacttest.CreateContactTestScript@3857f613]" started-at="2026-04-20T16:19:48 IST" name="configBS" finished-at="2026-04-20T16:19:48 IST" duration-ms="29" status="FAIL">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.aventstack.extentreports.reporter.ExtentSparkReporter.config()" because "this.spark" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.reporter.ExtentSparkReporter.config()" because "this.spark" is null
+at com.crm.BaseTest.BaseClassAnnotn.configBS(BaseClassAnnotn.java:51)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBS -->
+        <test-method is-config="true" signature="configBC(java.lang.String)[pri:0, instance:crmGenericUtility.contacttest.CreateContactTestScript@3857f613]" started-at="2026-04-20T16:19:48 IST" name="configBC" finished-at="2026-04-20T16:19:48 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBC -->
+        <test-method is-config="true" signature="configBM()[pri:0, instance:crmGenericUtility.contacttest.CreateContactTestScript@3857f613]" started-at="2026-04-20T16:19:48 IST" name="configBM" finished-at="2026-04-20T16:19:48 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configBM -->
+        <test-method signature="createcontactTest()[pri:0, instance:crmGenericUtility.contacttest.CreateContactTestScript@3857f613]" started-at="2026-04-20T16:19:48 IST" name="createcontactTest" finished-at="2026-04-20T16:19:48 IST" duration-ms="0" status="SKIP">
+          <exception class="java.lang.NullPointerException">
+            <message>
+              <![CDATA[Cannot invoke "com.aventstack.extentreports.reporter.ExtentSparkReporter.config()" because "this.spark" is null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.reporter.ExtentSparkReporter.config()" because "this.spark" is null
+at com.crm.BaseTest.BaseClassAnnotn.configBS(BaseClassAnnotn.java:51)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:358)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.NullPointerException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createcontactTest -->
+        <test-method is-config="true" signature="configAM()[pri:0, instance:crmGenericUtility.contacttest.CreateContactTestScript@3857f613]" started-at="2026-04-20T16:19:48 IST" name="configAM" finished-at="2026-04-20T16:19:48 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAM -->
+        <test-method is-config="true" signature="configAC()[pri:0, instance:crmGenericUtility.contacttest.CreateContactTestScript@3857f613]" started-at="2026-04-20T16:19:48 IST" name="configAC" finished-at="2026-04-20T16:19:48 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAC -->
+        <test-method is-config="true" signature="configAS()[pri:0, instance:crmGenericUtility.contacttest.CreateContactTestScript@3857f613]" started-at="2026-04-20T16:19:48 IST" name="configAS" finished-at="2026-04-20T16:19:48 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- configAS -->
+      </class> <!-- crmGenericUtility.contacttest.CreateContactTestScript -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
